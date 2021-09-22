@@ -7,7 +7,7 @@
 ## Documents d'architecture
  - [Business](https://github.com/CyrilCAVE/P8_POC_MedHead/wiki/Business)
  - [Data](https://github.com/CyrilCAVE/P8_POC_MedHead/wiki/Data)
- - [Application](https://github.com/CyrilCAVE/P8_POC_MedHead/wiki/Applciation)
+ - [Application](https://github.com/CyrilCAVE/P8_POC_MedHead/wiki/Aplication)
  - [Technology](https://github.com/CyrilCAVE/P8_POC_MedHead/wiki/Technology)
  - [Architecture State](https://github.com/CyrilCAVE/P8_POC_MedHead/wiki/Architecture) :
 *           - Base ligne
