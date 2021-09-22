@@ -1,1 +1,1 @@
-édité by Cyril Cavé
+edit by Cyril Cavé
