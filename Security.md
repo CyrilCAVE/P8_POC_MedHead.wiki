@@ -14,4 +14,4 @@ Api access
 * MaintenaceManagement via ProductionAdministrationKey 
 ***
 
-[home](https://github.com/CyrilCAVE/P8_POC_MedHead/wiki/Security)
+[home](https://github.com/CyrilCAVE/P8_POC_MedHead/wiki)
