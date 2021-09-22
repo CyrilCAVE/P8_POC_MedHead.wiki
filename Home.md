@@ -7,7 +7,7 @@
 
 ## Requirement and normative
 * [NHS requirement specification](https://digital.nhs.uk/about-nhs-digital/our-work/nhs-digital-data-and-technology-standards/framework)
-* [translation element](https://github.com/CyrilCAVE/P8_POC_MedHead/wiki/Home/nhsRequirement)
+* [Translation element of this specification](https://github.com/CyrilCAVE/P8_POC_MedHead/wiki/Home/nhsRequirement)
 
 ## StakeHolders
  - [StakeHolders](https://github.com/CyrilCAVE/P8_POC_MedHead/wiki/Stakeholders)
