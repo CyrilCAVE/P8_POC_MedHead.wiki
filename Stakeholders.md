@@ -29,8 +29,9 @@
 #Actor 
 <table>
 <tr><th>Who ?</th><th align="center">Role & organisation</th><th align="center">Results</th></tr>
-<tr> 
-</tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
 
 </table>
 
