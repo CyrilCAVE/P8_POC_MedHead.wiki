@@ -20,7 +20,7 @@
  - [Application](https://github.com/CyrilCAVE/P8_POC_MedHead/wiki/Application)
  - [Technology](https://github.com/CyrilCAVE/P8_POC_MedHead/wiki/Technology)
  - [Architecture State](https://github.com/CyrilCAVE/P8_POC_MedHead/wiki/Architecture) :
-           - Base ligne
+           - Base line
            - Intermediaire state
            - goals
 
