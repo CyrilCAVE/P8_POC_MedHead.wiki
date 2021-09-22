@@ -1,3 +1,4 @@
+## Organizations
 <table>
 <tr><th>Organisation</th><th align="center">Speciality field </th align="center"><th>Business motivations</th><th align="center">Notes</th></tr>
 <tr>
@@ -28,8 +29,6 @@
 
 
 ***
-# ACTOR
-
 ## Actor 
 <table>
 
