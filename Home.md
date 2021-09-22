@@ -6,11 +6,11 @@
 
 ## Documents d'architecture
  - [Business](https://github.com/CyrilCAVE/P8_POC_MedHead/wiki/Business)
- - Data
- - Application
- - Technology
- - Architecture State :
-          - Base ligne
-          - Intermediaire state
-          - goals
+ - [Data](https://github.com/CyrilCAVE/P8_POC_MedHead/wiki/Data)
+ - [Application]
+ - [Technology
+ - [Architecture State] :
+*           - Base ligne
+*           - Intermediaire state
+*           - goals
 
