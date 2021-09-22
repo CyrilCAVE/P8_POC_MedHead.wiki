@@ -1,5 +1,5 @@
 <table>
-<tr><th><b>Organisation</b></th><td align="center"><b>Speciality field</b> </th align="center"><th>Business motivations</th><td align="center"><b>Notes</b></th></tr>
+<tr><th>Organisation</th><th align="center">Speciality field </th align="center"><th>Business motivations</th><th align="center">Notes</th></tr>
 <tr>
 <td>Ursa Major Health</td><td>Planification de rendez-vous pour la médecine générale (GP)</td>
 <td>Amélioration des processus de travail dans le cadre de l'intégration manuelle avec d'autres systèmes.</td><td>Consolidation des rendez-vous et  éduction des problèmes d'intégration avec les systèmes de prise de rendez-vous hospitaliers.</td>
@@ -26,6 +26,12 @@
 </tr>
 
 </table>
+#Actor 
+<table>
+<tr><th>Who ?</th><th align="center">Role & organisation</th><th align="center">Results</th></tr>
+<tr> 
+</tr>
 
+</table>
 
  - [Home](https://github.com/CyrilCAVE/P8_POC_MedHead/wiki/)
