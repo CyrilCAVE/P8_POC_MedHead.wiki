@@ -4,12 +4,12 @@ Following  [NHS requirement specification](https://digital.nhs.uk/about-nhs-digi
 
 ## PATIENT
 
-NHS Number
-Name
-Firstname
-Adresses
-Email adresses
-Phones
+* NHS Number
+* Name
+* Firstname
+* Adresses
+* Email adresses
+* Phones
 
 
 [home](https://github.com/CyrilCAVE/P8_POC_MedHead/wiki/)
