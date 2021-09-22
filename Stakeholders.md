@@ -32,13 +32,24 @@
 <tr>
 <th>Who ?</th><th align="center">Role & organisation</th><th align="center">Results</th></tr>
 
-<tr><td>Kara Trace</td><td></td><td></td></tr>
+<tr><td>Kara Trace</td>
+<td>CIO, Ursa Major Health</td>
+<td>Intégration des systèmes de médecine générale en temps quasi réel avec des prestataires de soins de santé</td></tr>
 
-<tr><td>Anika Hansen</td><td></td><td></td></tr>
-<tr><td>Équipe d'intégratio n des systèmes de santé du RoyaumeUni
-</td><td></td><td></td></tr>
+<tr><td>Anika Hansen</td><td>PDG, Jupiter Scheduling Inc</td><td>Architecture de domaine consolidée avec des événements sécurisés circulant en temps réel entre les systèmes</td>
+</tr>
 
-<tr><td>Chris Pike </td><td></td><td></td></tr>
+<tr>
+<td>Équipe d'intégration des systèmes de santé du RoyaumeUni</td>
+<td>Emergency Expert Systems </td>
+<td>Enrichissement des données et accès aux données anonymisées des hôpitaux et des patients.</td>
+</tr>
+
+<tr><td>Chris Pike </td>
+<td> Architecte métier principal, Schedule Shed </td>
+<td> Réductions de pannes. Flux d'événements normalisés et infrastructure de sécurité pour réduire la responsabilité de l’organisation causée par des erreurs de planification.
+</td>
+</tr>
 
 </table>
 
