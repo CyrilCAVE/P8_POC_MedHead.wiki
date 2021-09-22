@@ -6,8 +6,33 @@
 
 ## StakeHolders
 <table>
-<tr><th>Organisation</th><td>Organisation</th><th>Organisation</th><td>Organisation</th></tr>
-<tr><td>Organisation</td><td>Organisation</td><td>Organisation</td><td>Organisation</td></tr>
+<tr><th>Organisation</th><td>Speciality field </th><th>Business motivations</th><td>note</th></tr>
+<tr>
+<td>Ursa Major Health</td><td>Planification de rendez-vous pour la médecine générale (GP)</td>
+<td>Amélioration des processus de travail dans le cadre de l'intégration manuelle avec d'autres systèmes.</td><td>Consolidation des rendez-vous et  éduction des problèmes d'intégration avec les systèmes de prise de rendez-vous hospitaliers.</td>
+</tr>
+<tr>
+<td>Jupiter Scheduling</td>
+<td>Prise de rendez vous à l'hopital</td>
+<td>Amélioration des processus de travail dans le cadre de l'intégration manuelle avec d'autres systèmes.</td>
+<td>Synergies avec d'autres
+systèmes de prise de
+rendez-vous et suppression
+des intégrations manuelles
+avec les systèmes de
+planification GP.
+</td>
+</tr>
+<tr>
+<td>Ursa Major Health</td><td>Planification de rendez-vous pour la médecine générale (GP)</td>
+<td>Amélioration des processus de travail dans le cadre de l'intégration manuelle avec d'autres systèmes.</td>
+<td>Consolidation des rendez-vous et  éduction des problèmes d'intégration avec les systèmes de prise de rendez-vous hospitaliers.</td>
+</tr>
+<tr>
+<td>Ursa Major Health</td><td>Planification de rendez-vous pour la médecine générale (GP)</td>
+<td>Amélioration des processus de travail dans le cadre de l'intégration manuelle avec d'autres systèmes.</td>
+<td>Consolidation des rendez-vous et  éduction des problèmes d'intégration avec les systèmes de prise de rendez-vous hospitaliers.</td>
+</tr>
 
 </table>
 
