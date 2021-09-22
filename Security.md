@@ -1,15 +1,15 @@
 ## Login
-### identification
-### authentification
+* identification
+* authentification
 ***
 
 ## Cloud Server
-Firewall
+* Firewall
 ***
 
 ## Data server
-Data Access 
-via API key
+* Data Access 
+* via API key
 ***
 
 [home](https://github.com/CyrilCAVE/P8_POC_MedHead/wiki/Security)
