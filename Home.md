@@ -6,7 +6,8 @@
 
 ## StakeHolders
 <table>
-<td><tr>Organisation</tr></td>
+<tr><td>Organisation</td></tr>
+<tr></tr>
 
 </table>
 
