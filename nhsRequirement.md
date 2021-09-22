@@ -1,10 +1,14 @@
-Principles Standards System must be applied
+# key standards for clinical safety, the use of data, interoperability and design interactions.
+
+## Principles Standards System must be applied
 1. Based on international standards and only specialised where it is necessary such as using the NHS Number as the primary identifier.
 2. Open standards
 3. Standards address
 4. clear evidence base of these standards being useful, usable and used. 
 5. That we have considered how these standards apply across health and care.
 
+
+## Expectations
 1. Patient Record
 NHS requirement data patient from the 07/06/2012 [amd 13/2010](https://nhs-prod.global.ssl.fastly.net/binaries/content/assets/website-assets/data-and-information/information-standards/standards-and-collections/isb-0149-nhs-number/01491362010isn.pdf)
 
