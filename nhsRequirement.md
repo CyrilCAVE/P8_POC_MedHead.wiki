@@ -25,10 +25,12 @@ This API uses OpenID Connect 1.0 which is a simple identity layer on top of the 
 6. services respond to Data Security and Protection Toolkit (DSPT)
 * People
 * Process
-* Technology
+* Technology 
  
 7. support FHIR-based APIs
 [Api catalogue](https://digital.nhs.uk/developer/api-catalogue?filter=api-service&filter=central)
+[application hosting](https://www.interopen.org/)
+
 
 8.
 
