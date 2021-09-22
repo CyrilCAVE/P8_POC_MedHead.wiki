@@ -2,7 +2,7 @@
 
 ## Goals :
  Concept evidence to book a bed in the closest hospital !
- Présentation de l'architecture cf [TOGAF® 9.1](https://pubs.opengroup.org/architecture/togaf91-doc/arch/) https://pubs.opengroup.org/architecture/togaf91-doc/arch/
+ Présentation de l'architecture de la solution dans le cadre cf [TOGAF® 9.1](https://pubs.opengroup.org/architecture/togaf91-doc/arch/) 
 
 
 ## Documents d'architecture
