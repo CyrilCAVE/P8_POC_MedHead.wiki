@@ -5,6 +5,7 @@
  Architecture solution, framework  cf [TOGAF® 9.1](https://pubs.opengroup.org/architecture/togaf91-doc/arch/) 
 
 ## StakeHolders
+ - [StalkeHolders](https://github.com/CyrilCAVE/P8_POC_MedHead/wiki/Stakeholders)
 <table>
 <tr><th>Organisation</th><td>Speciality field </th><th>Business motivations</th><td>note</th></tr>
 <tr>
