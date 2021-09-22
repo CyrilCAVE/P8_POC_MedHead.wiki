@@ -1,10 +1,10 @@
 # BUSINESS FUNCTION
 
 ### PATIENT MANAGEMENT
-searchByNHSNumber
-create unknown patient
-searchByName
-searchByFirstName
+* searchByNHSNumber
+* create unknown patient
+* searchByName
+* searchByFirstName
 ***
 
 ### STAFF MANAGEMENT
