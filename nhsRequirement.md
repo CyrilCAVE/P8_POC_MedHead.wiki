@@ -14,6 +14,7 @@ NHS requirement data patient from the 07/06/2012 [amd 13/2010](https://nhs-prod.
 
 2. Logging authenticated in to NHS systems
 The system must be approved
+This API uses OpenID Connect 1.0 which is a simple identity layer on top of the OAuth 2.0 protocol.
 
 3. Patient information
 
