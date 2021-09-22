@@ -24,8 +24,12 @@
 <td>Dépend actuellement de mises à jour manuelles peu fiables des systèmes de prise de rendez-vous lorsque le personnel n'est pas disponible.
 </td>
 </tr>
-
 </table>
+
+
+***
+# ACTOR
+
 ## Actor 
 <table>
 
