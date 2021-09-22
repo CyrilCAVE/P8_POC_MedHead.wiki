@@ -1,5 +1,16 @@
 # BUSINESS FUNCTION
 
+### PATIENT MANAGEMENT
+searchByNHSNumber
+create unknown patient
+searchByName
+searchByFirstName
+***
+
+### STAFF MANAGEMENT
+create/add/delete medical male or female Doctor
+create/add/delete medical male or female Nurse
+
 ### HOSPITAL MANAGEMENT
 create/delete an hospital
 ***
