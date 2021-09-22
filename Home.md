@@ -3,6 +3,8 @@
 ## Goals :
  Concept evidence to book a bed in the closest hospital !
  Architecture solution, framework  cf [TOGAF® 9.1](https://pubs.opengroup.org/architecture/togaf91-doc/arch/) 
+ Architecture micorservices
+
 
 ## StakeHolders
  - [StakeHolders](https://github.com/CyrilCAVE/P8_POC_MedHead/wiki/Stakeholders)
