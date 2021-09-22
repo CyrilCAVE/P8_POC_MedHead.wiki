@@ -9,7 +9,7 @@
  - Data
  - Application
  - Technology
- - États pertinent de l'architecture :
+ - Architecture State :
           - Base ligne
           - Intermediaire state
           - goals
