@@ -17,4 +17,22 @@ The system must be approved
 
 3. Patient information
 
+4. Data registers references Data Source
+
+5. IT systems mus be designed, developed and operated safely to conformed with clinical safety
+
+6. services respond to Data Security and Protection Toolkit (DSPT)
+* People
+* Process
+* Technology
+ 
+7. support FHIR-based APIs
+
+8.
+
+9.
+
+10.
+
+
 [home](https://github.com/CyrilCAVE/P8_POC_MedHead/wiki/)
