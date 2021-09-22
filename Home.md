@@ -5,10 +5,10 @@
  Architecture solution, framework  cf [TOGAF® 9.1](https://pubs.opengroup.org/architecture/togaf91-doc/arch/) 
 
 ## Documents d'architecture
- - Métiers
+ - Business
  - Data
- - Applications
- - Technologies
+ - Application
+ - Technology
  - États pertinent de l'architecture :
           - Base ligne
           - Intermediaire state
