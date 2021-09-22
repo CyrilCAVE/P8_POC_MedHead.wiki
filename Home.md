@@ -5,7 +5,7 @@
  Architecture solution, framework  cf [TOGAF® 9.1](https://pubs.opengroup.org/architecture/togaf91-doc/arch/) 
 
 ## Documents d'architecture
- - Business
+ - [Business](https://github.com/CyrilCAVE/P8_POC_MedHead/wiki/Business)
  - Data
  - Application
  - Technology
