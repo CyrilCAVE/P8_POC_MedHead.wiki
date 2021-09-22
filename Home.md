@@ -9,7 +9,7 @@
 
 
 
-## Documents d'architecture
+## Architecture Documents
  - [Business](https://github.com/CyrilCAVE/P8_POC_MedHead/wiki/Business)
  - [Data](https://github.com/CyrilCAVE/P8_POC_MedHead/wiki/Data)
  - [Application](https://github.com/CyrilCAVE/P8_POC_MedHead/wiki/Application)
