@@ -14,6 +14,7 @@
 ## Architecture Documents
  - [Business](https://github.com/CyrilCAVE/P8_POC_MedHead/wiki/Business)
  - [Data](https://github.com/CyrilCAVE/P8_POC_MedHead/wiki/Data)
+ - [Security](https://github.com/CyrilCAVE/P8_POC_MedHead/wiki/Security)
  - [Application](https://github.com/CyrilCAVE/P8_POC_MedHead/wiki/Application)
  - [Technology](https://github.com/CyrilCAVE/P8_POC_MedHead/wiki/Technology)
  - [Architecture State](https://github.com/CyrilCAVE/P8_POC_MedHead/wiki/Architecture) :
