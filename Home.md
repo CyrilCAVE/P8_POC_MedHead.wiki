@@ -12,9 +12,16 @@
 ## StakeHolders
  - [StakeHolders](https://github.com/CyrilCAVE/P8_POC_MedHead/wiki/Stakeholders)
 
-  
+## Validation Hypothesis
+### method / results
+ - Booking a bed hospital
 
+### POC Test strategy 
+ 
 ## Architecture Documents
+
+Principe validation
+
  - [Business](https://github.com/CyrilCAVE/P8_POC_MedHead/wiki/Business)
  - [Data](https://github.com/CyrilCAVE/P8_POC_MedHead/wiki/Data)
  - [Security](https://github.com/CyrilCAVE/P8_POC_MedHead/wiki/Security)
@@ -24,4 +31,17 @@
            - Base line
            - Intermediaire state
            - goals
+
+### Architecture Principe Document
+ - 
+
+### Reusable elements Description
+- Design / conception
+- Implémentation development / mise en oeuvre
+
+
+
+
+
+
 
