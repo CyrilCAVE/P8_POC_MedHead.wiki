@@ -16,12 +16,12 @@ Feature: **Create an hospital**
 Feature: **Delete an hospital**
    In order to verify that BBH Booking Bed Hospital application work correctly
    As a administrator user of application
-   I should be able to delete an hospital with a minimum fo data
+   I should be able to delete an hospital with a minimum fo data (id or name)
 
-   Scenario: Creation
+   Scenario: Delete an hospital
    Given I open BBH.com
    When I click on "Deleted an hospital" in menu list
-   Then I should get a page with field to fill
+   Then I should get a page with field to indicate this hospital is deleted
 
 ***
 
