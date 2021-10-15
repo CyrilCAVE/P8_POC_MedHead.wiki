@@ -1,7 +1,8 @@
-[Validation Hypothesis](https://pubs.opengroup.org/architecture/togaf91-doc/Validation) 
-[Test TDD](https://pubs.opengroup.org/architecture/togaf91-doc/test)
-[Kanban]((https://pubs.opengroup.org/architecture/togaf91-doc/kanban)
-[Process Operation]((https://pubs.opengroup.org/architecture/togaf91-doc/Process)
+Menu  : 
+> 1. [**Validation Hypothesis**](https://pubs.opengroup.org/architecture/togaf91-doc/Validation) 
+> 1. [Test TDD](https://pubs.opengroup.org/architecture/togaf91-doc/test)
+> 1. [Kanban](https://pubs.opengroup.org/architecture/togaf91-doc/kanban)
+> 1. [Process Operation](https://pubs.opengroup.org/architecture/togaf91-doc/Process)
 
 # Welcome to the MedHead wiki!
 
