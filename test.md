@@ -13,6 +13,20 @@ Feature: **Create an hospital**
 
 ***
 
+Feature: **Delete an hospital**
+   In order to verify that BBH Booking Bed Hospital application work correctly
+   As a administrator user of application
+   I should be able to delete an hospital with a minimum fo data
+
+   Scenario: Creation
+   Given I open BBH.com
+   When I click on "Deleted an hospital" in menu list
+   Then I should get a page with field to fill
+
+***
+
+
+
 
 Model 👍🏻 
 Feature: Check addition in Google calculator
