@@ -1,5 +1,7 @@
-Model 👍🏻 
-Feature: Create an hospital
+# Test TDD FEATURE AND SCENARIO
+
+
+Feature: ## ** Create an hospital **
    In order to verify that BBH Booking Bed Hospital application work correctly
    As a administrator user of application
    I should be able to create an hospital with a minimum fo data
