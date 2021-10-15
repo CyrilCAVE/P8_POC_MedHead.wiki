@@ -17,7 +17,7 @@ Feature: **Delete an hospital**
    As a administrator user of application
    I should be able to delete an hospital with a minimum fo data (id or name)
 
-    Scenario: Delete an hospital
+    _Scenario:_ Delete an hospital
    * Given I open BBH.com
    When I click on "Deleted an hospital" in menu list
    Then I should get a page with field to indicate this hospital is deleted
@@ -31,7 +31,7 @@ Feature: **Add a Bed to  hospital**
    As a administrator user of application
    I should be able to delete an hospital with a minimum fo data
 
-   Scenario: **Addition**
+   _Scenario:_ **Addition**
    * Given I open BBH.com
    When I click on "Deleted an hospital" in menu list
    Then I should get a page with the number of book available increase of one
