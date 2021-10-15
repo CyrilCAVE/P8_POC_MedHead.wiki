@@ -32,22 +32,22 @@ Feature: **Add a Bed to  hospital**
    As a administrator user of application
    I should be able to delete an hospital with a minimum fo data
 
-   Scenario: Creation
+   Scenario: **Addition**
    Given I open BBH.com
    When I click on "Deleted an hospital" in menu list
-   Then I should get a page with field to fill
+   Then I should get a page with the number of book available increase of one
 
 ***
 
-Feature: **Delete a Bed to hospital**
+Feature: **Subtraction**
    In order to verify that BBH Booking Bed Hospital application work correctly
    As a administrator user of application
-   I should be able to delete an hospital with a minimum fo data
+   I should be able to delete bed  to an hospital with a minimum fo data
 
    Scenario: Creation
    Given I open BBH.com
-   When I click on "Deleted an hospital" in menu list
-   Then I should get a page with field to fill
+   When I click on "Deleted a bed to an hospital" in menu list
+   Then I should get a page with the number of book available decrease of one
 
 ***
 ## BED BOOKING ##
