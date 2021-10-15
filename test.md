@@ -6,7 +6,7 @@ Feature: **Create an hospital**
    _As_ a administrator user of application
    _I should be able to_ create an hospital with a minimum fo data
 
-     Scenario: DeleteHospital
+     Scenario: CreateHospital
  * _Given I_ open BBH.com
    _When I_ click on "creation an hospital" in menu list
    _Then I_ should get a page with field to fill
@@ -43,7 +43,7 @@ Feature: **Subtraction**
    As a administrator user of application
    I should be able to delete bed  to an hospital with a minimum fo data
 
-   Scenario: Creation
+   _Scenario:_ Creation
    * Given I open BBH.com
    When I click on "Deleted a bed to an hospital" in menu list
    Then I should get a page with the number of book available decrease of one
