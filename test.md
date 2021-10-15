@@ -1,4 +1,4 @@
-# Test TDD FEATURE AND SCENARIO
+# Test TDD FEATURES AND SCENARIOS
 
 
 Feature: ## ** Create an hospital **
