@@ -74,7 +74,7 @@ Feature: **Unbook a Bed to  hospital**
    Then I should get a number minus one
 ***
 
-Model 👍🏻 
+## Model 👍🏻 ##
 Feature: Check addition in Google calculator
    In order to verify that google calculator work correctly
    As a user of google
