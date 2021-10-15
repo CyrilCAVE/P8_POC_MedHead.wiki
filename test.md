@@ -6,8 +6,8 @@ Feature: **Create an hospital**
    _As_ a administrator user of application
    _I should be able to_ create an hospital with a minimum fo data
 
-    _Scenario:_ Creation
-   * _Given I_ open BBH.com
+    Scenario: Creation
+ * _Given I_ open BBH.com
    _When I_ click on "creation an hospital" in menu list
    _Then I_ should get a page with field to fill
 ***
@@ -17,8 +17,8 @@ Feature: **Delete an hospital**
    As a administrator user of application
    I should be able to delete an hospital with a minimum fo data (id or name)
 
-    _Scenario:_ Delete an hospital
-   * Given I open BBH.com
+     Scenario: Creation
+* Given I open BBH.com
    When I click on "Deleted an hospital" in menu list
    Then I should get a page with field to indicate this hospital is deleted
 
@@ -31,7 +31,7 @@ Feature: **Add a Bed to  hospital**
    As a administrator user of application
    I should be able to delete an hospital with a minimum fo data
 
-   _Scenario:_ **Addition**
+   _Scenario:_ Addition
    * Given I open BBH.com
    When I click on "Deleted an hospital" in menu list
    Then I should get a page with the number of book available increase of one
