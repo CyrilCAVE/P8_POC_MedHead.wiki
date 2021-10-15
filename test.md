@@ -50,7 +50,7 @@ Feature: **Delete a Bed to hospital**
    Then I should get a page with field to fill
 
 ***
-
+## BED BOOKING ##
 ***
 Feature: **Book a Bed to  hospital**
    In order to verify that BBH Booking Bed Hospital application work correctly
