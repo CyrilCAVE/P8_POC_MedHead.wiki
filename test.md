@@ -2,22 +2,22 @@
 ## HOSPITAL MANAGEMENT ##
 ***
 Feature: **Create an hospital**
-   _In order to_ verify that BBH Booking Bed Hospital application work correctly
+   * _In order to_ verify that BBH Booking Bed Hospital application work correctly
    _As_ a administrator user of application
    _I should be able to_ create an hospital with a minimum fo data
 
-   _Scenario:_ Creation
+   * _Scenario:_ Creation
    _Given I_ open BBH.com
    _When I_ click on "creation an hospital" in menu list
    _Then I_ should get a page with field to fill
 ***
 
 Feature: **Delete an hospital**
-   In order to verify that BBH Booking Bed Hospital application work correctly
+   * In order to verify that BBH Booking Bed Hospital application work correctly
    As a administrator user of application
    I should be able to delete an hospital with a minimum fo data (id or name)
 
-   Scenario: Delete an hospital
+   * Scenario: Delete an hospital
    Given I open BBH.com
    When I click on "Deleted an hospital" in menu list
    Then I should get a page with field to indicate this hospital is deleted
@@ -27,11 +27,11 @@ Feature: **Delete an hospital**
 ## BED MANAGEMENT ##
 ***
 Feature: **Add a Bed to  hospital**
-   In order to verify that BBH Booking Bed Hospital application work correctly
+   * In order to verify that BBH Booking Bed Hospital application work correctly
    As a administrator user of application
    I should be able to delete an hospital with a minimum fo data
 
-   Scenario: **Addition**
+   * Scenario: **Addition**
    Given I open BBH.com
    When I click on "Deleted an hospital" in menu list
    Then I should get a page with the number of book available increase of one
@@ -39,11 +39,11 @@ Feature: **Add a Bed to  hospital**
 ***
 
 Feature: **Subtraction**
-   In order to verify that BBH Booking Bed Hospital application work correctly
+   * In order to verify that BBH Booking Bed Hospital application work correctly
    As a administrator user of application
    I should be able to delete bed  to an hospital with a minimum fo data
 
-   Scenario: Creation
+   * Scenario: Creation
    Given I open BBH.com
    When I click on "Deleted a bed to an hospital" in menu list
    Then I should get a page with the number of book available decrease of one
@@ -52,33 +52,33 @@ Feature: **Subtraction**
 ## BED BOOKING ##
 ***
 Feature: **Book a Bed to  hospital**
-   In order to verify that BBH Booking Bed Hospital application work correctly
+   * In order to verify that BBH Booking Bed Hospital application work correctly
    As a user of application
    I should be able to book a bed in an hospital
 
    Scenario: Book
-   Given I open BBH.com
+   * Given I open BBH.com
    When I click on "Book an hospital" in menu list
    Then I should get a page with the number of book available decrease of one
 
 ***
 Feature: **Unbook a Bed to  hospital**
-   In order to verify that BBH Booking Bed Hospital application work correctly
+   * In order to verify that BBH Booking Bed Hospital application work correctly
    As a user of application
    I should be able to unbooked an hospital
 
-   Scenario: unbook
+   * Scenario: unbook
    _Given I_ open BBH.com
    _When I_ click on "unbook an hospital" in menu list
    _Then I_ should get a page with the number of book available increase of one
 
 ***
 Feature: **getting a list about to  hospital where a bed is available**
-   In order to verify that BBH Booking Bed Hospital application work correctly
+   * In order to verify that BBH Booking Bed Hospital application work correctly
    As a user of application
    I should be able to get a list of hospitals with free bed
 
-   Scenario: get a list
+   * Scenario: get a list
    _Given I_ open BBH.com
    _When I_ click on "unbook an hospital" in menu list
    _Then I_ should get a page with the Hospitals about some bed are available
@@ -87,11 +87,11 @@ Feature: **getting a list about to  hospital where a bed is available**
 
 
 Feature: **getting a list about to  hospital where the hospital is the rearest**
-   In order to verify that BBH Booking Bed Hospital application work correctly
+   * In order to verify that BBH Booking Bed Hospital application work correctly
    As a user of application
    I should be able to get a ordered list of hospitals with the nearest is displayed on the first line
 
-   Scenario: get a ordered list
+   * Scenario: get a ordered list
    Given I open BBH.com
    When I click on "displayed" the list
    Then I should get a page with the Hospitals about some beds are available and the nearest in first
