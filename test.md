@@ -1,6 +1,6 @@
 # TDD FEATURES AND SCENARIOS
-
-
+## HOSPITAL MANAGEMENT ##
+***
 Feature: **Create an hospital**
    In order to verify that BBH Booking Bed Hospital application work correctly
    As a administrator user of application
@@ -25,8 +25,54 @@ Feature: **Delete an hospital**
 
 ***
 
+## BED MANAGEMENT ##
+***
+Feature: **Add a Bed to  hospital**
+   In order to verify that BBH Booking Bed Hospital application work correctly
+   As a administrator user of application
+   I should be able to delete an hospital with a minimum fo data
 
+   Scenario: Creation
+   Given I open BBH.com
+   When I click on "Deleted an hospital" in menu list
+   Then I should get a page with field to fill
 
+***
+
+Feature: **Delete a Bed to hospital**
+   In order to verify that BBH Booking Bed Hospital application work correctly
+   As a administrator user of application
+   I should be able to delete an hospital with a minimum fo data
+
+   Scenario: Creation
+   Given I open BBH.com
+   When I click on "Deleted an hospital" in menu list
+   Then I should get a page with field to fill
+
+***
+
+***
+Feature: **Book a Bed to  hospital**
+   In order to verify that BBH Booking Bed Hospital application work correctly
+   As a administrator user of application
+   I should be able to delete an hospital with a minimum fo data
+
+   Scenario: Book
+   Given I open BBH.com
+   When I click on "Book an hospital" in menu list
+   Then I should get a page with field to fill
+
+***
+Feature: **Unbook a Bed to  hospital**
+   In order to verify that BBH Booking Bed Hospital application work correctly
+   As a administrator user of application
+   I should be able to unbooked an hospital
+
+   Scenario: unbook
+   Given I open BBH.com
+   When I click on "unbook an hospital" in menu list
+   Then I should get a number minus one
+***
 
 Model 👍🏻 
 Feature: Check addition in Google calculator
