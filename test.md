@@ -10,7 +10,6 @@ Feature: **Create an hospital**
    Given I open BBH.com
    When I click on "creation an hospital" in menu list
    Then I should get a page with field to fill
-
 ***
 
 Feature: **Delete an hospital**
