@@ -1,7 +1,7 @@
-
-![hospital](https://giphy.com/embed/YNDbZTooEeoRW)
-
-<iframe src="https://giphy.com/embed/YNDbZTooEeoRW" width="480" height="368" frameBorder="0" class="giphy-embed" allowFullScreen></iframe><p><a href="https://giphy.com/gifs/animation-flexing-califjenni3-YNDbZTooEeoRW">via GIPHY</a></p>
+[Validation Hypothesis](https://pubs.opengroup.org/architecture/togaf91-doc/Validation) 
+[Test TDD](https://pubs.opengroup.org/architecture/togaf91-doc/test)
+[Kanban]((https://pubs.opengroup.org/architecture/togaf91-doc/kanban)
+[Process Operation]((https://pubs.opengroup.org/architecture/togaf91-doc/Process)
 
 # Welcome to the MedHead wiki!
 
