@@ -55,12 +55,12 @@ Feature: **Delete a Bed to hospital**
 Feature: **Book a Bed to  hospital**
    In order to verify that BBH Booking Bed Hospital application work correctly
    As a administrator user of application
-   I should be able to delete an hospital with a minimum fo data
+   I should be able to book a bed in an hospital
 
    Scenario: Book
    Given I open BBH.com
    When I click on "Book an hospital" in menu list
-   Then I should get a page with field to fill
+   Then I should get a page with the number of book available decrease of one
 
 ***
 Feature: **Unbook a Bed to  hospital**
@@ -71,7 +71,8 @@ Feature: **Unbook a Bed to  hospital**
    Scenario: unbook
    Given I open BBH.com
    When I click on "unbook an hospital" in menu list
-   Then I should get a number minus one
+   Then I should get a page with the number of book available increase of one
+
 ***
 
 ## Model 👍🏻 ##
