@@ -73,12 +73,12 @@ Feature: **Unbook a Bed to  hospital**
    _Then I_ should get a page with the number of book available increase of one
 
 ***
-Feature: **getting a list about to  hospital where a bed is available**
+Feature: **getting a list about hospital where a bed is available to book**
    * In order to verify that BBH Booking Bed Hospital application work correctly
    As a user of application
    I should be able to get a list of hospitals with free bed
 
-   Scenario: get a list
+   Scenario: BedHospitallist
    * _Given I_ open BBH.com
    _When I_ click on "unbook an hospital" in menu list
    _Then I_ should get a page with the Hospitals about some bed are available
