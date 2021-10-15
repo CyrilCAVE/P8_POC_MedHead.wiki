@@ -2,14 +2,14 @@
 ## HOSPITAL MANAGEMENT ##
 ***
 Feature: **Create an hospital**
-   In order to verify that BBH Booking Bed Hospital application work correctly
-   As a administrator user of application
-   I should be able to create an hospital with a minimum fo data
+   _In order to_ verify that BBH Booking Bed Hospital application work correctly
+   _As_ a administrator user of application
+   _I should be able to_ create an hospital with a minimum fo data
 
-   Scenario: Creation
-   Given I open BBH.com
-   When I click on "creation an hospital" in menu list
-   Then I should get a page with field to fill
+   _Scenario:_ Creation
+   _Given I_ open BBH.com
+   _When I_ click on "creation an hospital" in menu list
+   _Then I_ should get a page with field to fill
 ***
 
 Feature: **Delete an hospital**
