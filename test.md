@@ -6,8 +6,8 @@ Feature: **Create an hospital**
    _As_ a administrator user of application
    _I should be able to_ create an hospital with a minimum fo data
 
-   * _Scenario:_ Creation
-   _Given I_ open BBH.com
+    _Scenario:_ Creation
+   * _Given I_ open BBH.com
    _When I_ click on "creation an hospital" in menu list
    _Then I_ should get a page with field to fill
 ***
@@ -17,8 +17,8 @@ Feature: **Delete an hospital**
    As a administrator user of application
    I should be able to delete an hospital with a minimum fo data (id or name)
 
-   * Scenario: Delete an hospital
-   Given I open BBH.com
+    Scenario: Delete an hospital
+   * Given I open BBH.com
    When I click on "Deleted an hospital" in menu list
    Then I should get a page with field to indicate this hospital is deleted
 
@@ -31,8 +31,8 @@ Feature: **Add a Bed to  hospital**
    As a administrator user of application
    I should be able to delete an hospital with a minimum fo data
 
-   * Scenario: **Addition**
-   Given I open BBH.com
+   Scenario: **Addition**
+   * Given I open BBH.com
    When I click on "Deleted an hospital" in menu list
    Then I should get a page with the number of book available increase of one
 
@@ -43,8 +43,8 @@ Feature: **Subtraction**
    As a administrator user of application
    I should be able to delete bed  to an hospital with a minimum fo data
 
-   * Scenario: Creation
-   Given I open BBH.com
+   Scenario: Creation
+   * Given I open BBH.com
    When I click on "Deleted a bed to an hospital" in menu list
    Then I should get a page with the number of book available decrease of one
 
@@ -67,8 +67,8 @@ Feature: **Unbook a Bed to  hospital**
    As a user of application
    I should be able to unbooked an hospital
 
-   * Scenario: unbook
-   _Given I_ open BBH.com
+   Scenario: unbook
+   * _Given I_ open BBH.com
    _When I_ click on "unbook an hospital" in menu list
    _Then I_ should get a page with the number of book available increase of one
 
@@ -78,8 +78,8 @@ Feature: **getting a list about to  hospital where a bed is available**
    As a user of application
    I should be able to get a list of hospitals with free bed
 
-   * Scenario: get a list
-   _Given I_ open BBH.com
+   Scenario: get a list
+   * _Given I_ open BBH.com
    _When I_ click on "unbook an hospital" in menu list
    _Then I_ should get a page with the Hospitals about some bed are available
 
@@ -91,8 +91,8 @@ Feature: **getting a list about to  hospital where the hospital is the rearest**
    As a user of application
    I should be able to get a ordered list of hospitals with the nearest is displayed on the first line
 
-   * Scenario: get a ordered list
-   Given I open BBH.com
+   Scenario: get a ordered list
+   * Given I open BBH.com
    When I click on "displayed" the list
    Then I should get a page with the Hospitals about some beds are available and the nearest in first
 
@@ -109,7 +109,7 @@ Feature: Check addition in Google calculator
    I should be able to get correct addition result
 
    Scenario: Addition
-   Given I open google.com
+   * Given I open google.com
    When I enter 2+2 in search textbox
    Then I should get result as 4
 
