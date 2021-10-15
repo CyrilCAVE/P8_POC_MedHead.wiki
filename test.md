@@ -6,7 +6,7 @@ Feature: **Create an hospital**
    _As_ a administrator user of application
    _I should be able to_ create an hospital with a minimum fo data
 
-    Scenario: Creation
+     Scenario: DeleteHospital
  * _Given I_ open BBH.com
    _When I_ click on "creation an hospital" in menu list
    _Then I_ should get a page with field to fill
@@ -17,7 +17,7 @@ Feature: **Delete an hospital**
    As a administrator user of application
    I should be able to delete an hospital with a minimum fo data (id or name)
 
-     Scenario: Creation
+     Scenario: DeleteHospital
 * Given I open BBH.com
    When I click on "Deleted an hospital" in menu list
    Then I should get a page with field to indicate this hospital is deleted
