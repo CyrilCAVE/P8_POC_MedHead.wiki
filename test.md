@@ -38,12 +38,12 @@ Feature: **Add a Bed to  hospital**
 
 ***
 
-Feature: **Subtraction**
+Feature: **Subtraction a bed to the hospital**
    * In order to verify that BBH Booking Bed Hospital application work correctly
    As a administrator user of application
    I should be able to delete bed  to an hospital with a minimum fo data
 
-   _Scenario:_ Creation
+   _Scenario:_ Subtraction
    * Given I open BBH.com
    When I click on "Deleted a bed to an hospital" in menu list
    Then I should get a page with the number of book available decrease of one
@@ -56,7 +56,7 @@ Feature: **Book a Bed to  hospital**
    As a user of application
    I should be able to book a bed in an hospital
 
-   Scenario: Book
+   Scenario: BedBooking
    * Given I open BBH.com
    When I click on "Book an hospital" in menu list
    Then I should get a page with the number of book available decrease of one
@@ -78,7 +78,7 @@ Feature: **getting a list about hospital where a bed is available to book**
    As a user of application
    I should be able to get a list of hospitals with free bed
 
-   Scenario: BedHospitallist
+   Scenario: BedHospitalList
    * _Given I_ open BBH.com
    _When I_ click on "unbook an hospital" in menu list
    _Then I_ should get a page with the Hospitals about some bed are available
