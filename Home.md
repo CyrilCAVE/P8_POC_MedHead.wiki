@@ -1,8 +1,8 @@
 Menu  : 
-> 1. [**Validation Hypothesis**](https://pubs.opengroup.org/architecture/togaf91-doc/Validation) 
-> 1. [**Test TDD**](https://pubs.opengroup.org/architecture/togaf91-doc/test)
-> 1. [**Kanban**](https://pubs.opengroup.org/architecture/togaf91-doc/kanban)
-> 1. [**Process Operation**](https://pubs.opengroup.org/architecture/togaf91-doc/Process)
+> 1. [**Validation Hypothesis**](https://github.com/CyrilCAVE/P8_POC_MedHead/wiki//Validation) 
+> 1. [**Test TDD**](https://github.com/CyrilCAVE/P8_POC_MedHead/wiki/test)
+> 1. [**Kanban**](https://github.com/CyrilCAVE/P8_POC_MedHead/wiki/kanban)
+> 1. [**Process Operation**](https://github.com/CyrilCAVE/P8_POC_MedHead/wiki/Process)
 
 # Welcome to the MedHead wiki!
 
