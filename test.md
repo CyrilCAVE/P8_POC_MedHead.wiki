@@ -54,7 +54,7 @@ Feature: **Subtraction**
 ***
 Feature: **Book a Bed to  hospital**
    In order to verify that BBH Booking Bed Hospital application work correctly
-   As a administrator user of application
+   As a user of application
    I should be able to book a bed in an hospital
 
    Scenario: Book
@@ -65,15 +65,43 @@ Feature: **Book a Bed to  hospital**
 ***
 Feature: **Unbook a Bed to  hospital**
    In order to verify that BBH Booking Bed Hospital application work correctly
-   As a administrator user of application
+   As a user of application
    I should be able to unbooked an hospital
 
    Scenario: unbook
-   Given I open BBH.com
-   When I click on "unbook an hospital" in menu list
-   Then I should get a page with the number of book available increase of one
+   _Given I_ open BBH.com
+   _When I_ click on "unbook an hospital" in menu list
+   _Then I_ should get a page with the number of book available increase of one
 
 ***
+Feature: **getting a list about to  hospital where a bed is available**
+   In order to verify that BBH Booking Bed Hospital application work correctly
+   As a user of application
+   I should be able to get a list of hospitals with free bed
+
+   Scenario: get a list
+   _Given I_ open BBH.com
+   _When I_ click on "unbook an hospital" in menu list
+   _Then I_ should get a page with the Hospitals about some bed are available
+
+***
+
+
+Feature: **getting a list about to  hospital where the hospital is the rearest**
+   In order to verify that BBH Booking Bed Hospital application work correctly
+   As a user of application
+   I should be able to get a ordered list of hospitals with the nearest is displayed on the first line
+
+   Scenario: get a ordered list
+   Given I open BBH.com
+   When I click on "displayed" the list
+   Then I should get a page with the Hospitals about some beds are available and the nearest in first
+
+***
+
+
+
+
 
 ## Model 👍🏻 ##
 Feature: Check addition in Google calculator
